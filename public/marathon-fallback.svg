@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="City skyline fallback image">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7c59f"/>
+      <stop offset="0.48" stop-color="#9bc7c3"/>
+      <stop offset="1" stop-color="#254f5f"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2="1">
+      <stop offset="0" stop-color="#2d7f84"/>
+      <stop offset="1" stop-color="#0f4b58"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" x2="1">
+      <stop offset="0" stop-color="#222f3a"/>
+      <stop offset="1" stop-color="#4d5a63"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <circle cx="172" cy="138" r="78" fill="#fff1c7" opacity="0.92"/>
+  <path d="M0 302c96-59 179-77 249-54 66 22 94 74 168 79 90 6 129-65 217-50 84 14 105 86 187 87 89 1 132-83 220-78 64 4 112 53 159 102v287H0z" fill="#17424f" opacity="0.58"/>
+  <path d="M0 356h72v-86h61v86h48V222h88v134h35V174h71v182h51v-112h80v112h42V198h103v158h43v-74h75v74h41V151h89v205h55v-122h82v122h53v-82h109v401H0z" fill="#18313b"/>
+  <path d="M83 293h17v17H83zm145-31h18v18h-18zm0 46h18v18h-18zm100-88h16v18h-16zm0 48h16v18h-16zm278-30h18v18h-18zm0 49h18v18h-18zm258-95h18v18h-18zm0 50h18v18h-18zm0 50h18v18h-18zm146-21h18v18h-18zm0 48h18v18h-18z" fill="#f7d28d" opacity="0.78"/>
+  <path d="M0 455c118-26 224-22 318 12 112 40 213 40 344-6 111-39 286-38 538 5v209H0z" fill="url(#water)" opacity="0.9"/>
+  <path d="M696 675 461 418h111l304 257z" fill="url(#road)"/>
+  <path d="M704 675 512 418" fill="none" stroke="#e9f0ea" stroke-width="9" stroke-dasharray="28 26" opacity="0.86"/>
+  <path d="M0 520c87 13 174 15 262 5 96-11 184-34 279-20 59 9 104 33 156 57 91 43 176 48 273 26 85-19 156-54 230-61v148H0z" fill="#e7f1e9" opacity="0.16"/>
+</svg>
